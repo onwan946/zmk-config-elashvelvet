@@ -89,7 +89,7 @@
             >;
 
             label = "BASE";
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_1 {
@@ -101,7 +101,7 @@
            &trans     &kp C_PLAY_PAUSE      &kp C_VOL_DN         &trans           &trans          &trans  &trans            &mkp MCLK          &kp INSERT      &kp PIPE
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_2 {
@@ -113,7 +113,7 @@
            &trans     &trans   &trans    &trans    &trans             &trans        &trans        &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_CLR
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_3 {
@@ -125,7 +125,7 @@
         &trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_4 {
@@ -137,7 +137,7 @@
         &trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_5 {
@@ -149,7 +149,7 @@
         &trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_6 {
@@ -161,7 +161,7 @@
         &trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
 
         layer_7 {
@@ -173,7 +173,7 @@
         &trans  &trans  &trans  &trans  &trans           &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&rsr_scroll &rsr_scroll>;
+            sensor-bindings = <&scroll_encoder &scroll_encoder>;
         };
     };
 };
